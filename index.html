@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recetas Móviles</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Recetas Favoritas</h1>
+<div class="formulario">
+<input type="text" id="nombre" placeholder="Nombre de la receta">
+<input type="text" id="categoria" placeholder="Categoría">
+<input type="number" id="tiempo" placeholder="Tiempo en minutos">
+<input type="text" id="imagen" placeholder="Ruta de imagen">
+<button onclick="agregarReceta()">
+Agregar receta
+</button>
+</div>
+
+<div class="busqueda">
+<input type="text" id="buscar" placeholder="Buscar receta">
+<select id="filtroCategoria">
+<option value="">Todas las categorías</option>
+<option value="Postres">Postres</option>
+<option value="Bebidas">Bebidas</option>
+<option value="Comida saludable">Comida saludable</option>
+<option value="Platillos típicos">Platillos típicos</option>
+<option value="Restaurantes favoritos">Restaurantes favoritos</option>
+<option value="Comida rápida">Comida rápida</option>
+<option value="Italiana">Italiana</option>
+</select>
+<button onclick="buscarReceta()">
+Buscar
+</button>
+<button onclick="mostrarRecetas()">
+Mostrar todas
+</button>
+</div>
+
+<div id="contenedor"></div>
+<script src="script.js"></script>
+
+</body>
+</html>
